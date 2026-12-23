@@ -1,0 +1,81 @@
+# postal-mail-mcp
+
+An MCP server that lets your AI agent send postal mail: physical letters, USPS Certified Mail and postcards. The agent
+writes it, you check every page and the price, and you pay by card. [MailmanAPI](https://mailmanapi.com) prints it, puts it
+in an envelope with postage and mails it by USPS.
+
+No account, API key or subscription. One page is $1.67 by First-Class Mail, $9.80 by Certified Mail, and $13.16 by
+Certified Mail with an electronic return receipt.
+
+## Add it
+
+**Claude Code**
+
+```sh
+claude mcp add mailmanapi -- npx -y postal-mail-mcp
+```
+
+**Codex**
+
+```sh
+codex mcp add mailmanapi -- npx -y postal-mail-mcp
+```
+
+**Claude Desktop, Cursor, Windsurf and other apps with a JSON config**
+
+```json
+{
+  "mcpServers": {
+    "mailmanapi": { "command": "npx", "args": ["-y", "postal-mail-mcp"] }
+  }
+}
+```
+
+**VS Code** (`.vscode/mcp.json`)
+
+```json
+{
+  "servers": {
+    "mailmanapi": { "command": "npx", "args": ["-y", "postal-mail-mcp"] }
+  }
+}
+```
+
+Does your app take a web address for an MCP server? Then you don't need this package. Use `https://mailmanapi.com/mcp`.
+For the Claude and ChatGPT apps, follow the steps at [mailmanapi.com/assistants](https://mailmanapi.com/assistants).
+
+## Then ask
+
+- "Mail a letter to my landlord by Certified Mail and ask for my deposit back."
+- "What does it cost to send two pages by Certified Mail with a return receipt?"
+- "Where is the letter I sent on Monday?"
+
+Your agent gives you a private link. Open it to check the pages and pay. Nothing is printed or charged
+before that.
+
+## Tools
+
+| Tool | What it does |
+| --- | --- |
+| `send_mail` | Prepares a letter or postcard, free, and returns the link where you check it and pay |
+| `quote_mail` | Gives the exact price |
+| `get_mail` | Says where a letter is, with its tracking number |
+| `cancel_mail` | Deletes a draft, or stops a paid letter within 30 minutes |
+| `verify_address` | Checks a US address |
+| `bundle_approvals` | Puts several letters behind one link, so you pay once |
+| `list_mail_types` | Lists what you can send and the starting prices |
+| `list_mail`, `get_balance`, `approve_mail` | For API keys: your letters, your balance, and paying from it if you turned that on |
+
+It mails to addresses in the United States.
+
+## With an API key
+
+Set `MAILMANAPI_KEY` in the server's environment. Get one at [mailmanapi.com/developers](https://mailmanapi.com/developers).
+A test key goes through every step, and nothing is mailed or charged.
+
+Building in Node or Python instead? See [mailmanapi-js](https://github.com/mailmanapi/mailmanapi-js) and
+[mailmanapi-python](https://github.com/mailmanapi/mailmanapi-python).
+
+## License
+
+MIT. Questions: support@mailmanapi.com
