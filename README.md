@@ -28,6 +28,12 @@ Or install the plugin, which adds skills for letters, Certified Mail and PDFs:
 codex mcp add mailmanapi -- npx -y postal-mail-mcp
 ```
 
+**Gemini CLI**
+
+```sh
+gemini extensions install https://github.com/mailmanapi/postal-mail-mcp
+```
+
 **Claude Desktop, Cursor, Windsurf and other apps with a JSON config**
 
 ```json

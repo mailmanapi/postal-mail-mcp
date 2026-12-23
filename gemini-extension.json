@@ -1,0 +1,11 @@
+{
+  "name": "postal-mail",
+  "version": "0.2.1",
+  "description": "Send postal mail: letters, USPS Certified Mail and postcards. You check every page and pay by card. No account or API key.",
+  "mcpServers": {
+    "mailmanapi": {
+      "url": "https://mailmanapi.com/mcp",
+      "type": "http"
+    }
+  }
+}
