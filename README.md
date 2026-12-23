@@ -62,7 +62,7 @@ can test the server there with the [MCP Inspector](https://glama.ai/mcp/inspecto
 - "What does it cost to send two pages by Certified Mail with a return receipt?"
 - "Where is the letter I sent on Monday?"
 
-Your agent gives you a private link. Open it to check the pages and pay. Nothing is printed or charged
+Your agent gives you a private link to a hosted checkout page. Open it to check the pages and pay. Nothing is printed or charged
 before that.
 
 ## Skill for other agents
