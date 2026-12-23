@@ -51,6 +51,11 @@ codex mcp add mailmanapi -- npx -y postal-mail-mcp
 Does your app take a web address for an MCP server? Then you don't need this package. Use `https://mailmanapi.com/mcp`.
 For the Claude and ChatGPT apps, follow the steps at [mailmanapi.com/assistants](https://mailmanapi.com/assistants).
 
+## Try it first
+
+[postal-mail-mcp on Glama](https://glama.ai/mcp/servers/mailmanapi/postal-mail-mcp) lists every tool and its checks, and you
+can test the server there with the [MCP Inspector](https://glama.ai/mcp/inspector) before you install it.
+
 ## Then ask
 
 - "Mail a letter to my landlord by Certified Mail and ask for my deposit back."
