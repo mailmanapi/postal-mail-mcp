@@ -1,0 +1,12 @@
+{
+  "name": "mailmanapi",
+  "owner": { "name": "MailmanAPI", "email": "support@mailmanapi.com" },
+  "plugins": [
+    {
+      "name": "mailmanapi",
+      "source": { "source": "github", "repo": "mailmanapi/claude-plugin" },
+      "description": "Send physical mail from Claude Code: USPS letters and Certified Mail with a return receipt. You see the pages and the price before you pay.",
+      "homepage": "https://mailmanapi.com/assistants"
+    }
+  ]
+}

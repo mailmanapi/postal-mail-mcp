@@ -15,6 +15,13 @@ Certified Mail with an electronic return receipt.
 claude mcp add mailmanapi -- npx -y postal-mail-mcp
 ```
 
+Or install the plugin, which adds skills for letters, Certified Mail and PDFs:
+
+```text
+/plugin marketplace add mailmanapi/postal-mail-mcp
+/plugin install mailmanapi@mailmanapi
+```
+
 **Codex**
 
 ```sh
@@ -52,6 +59,11 @@ For the Claude and ChatGPT apps, follow the steps at [mailmanapi.com/assistants]
 
 Your agent gives you a private link. Open it to check the pages and pay. Nothing is printed or charged
 before that.
+
+## Skill for other agents
+
+[`skills/send-postal-mail/SKILL.md`](skills/send-postal-mail/SKILL.md) tells any agent that reads skills how to mail a
+letter from start to finish: what to ask, which service fits, and when a Post Office counter is the better choice.
 
 ## Tools
 
