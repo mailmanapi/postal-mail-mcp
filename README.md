@@ -1,25 +1,26 @@
 # postal-mail-mcp
 
-An MCP server that lets your AI agent send postal mail: physical letters, USPS Certified Mail and postcards. The agent
-writes it, you check every page and the price, and you pay by card. [MailmanAPI](https://mailmanapi.com) prints it, puts it
-in an envelope with postage and mails it by USPS.
+A Claude Code plugin, an MCP server and an agent skill that let your AI agent send postal mail: physical letters, USPS
+Certified Mail and postcards. The agent writes it, you check every page and the price, and you pay by card.
+[MailmanAPI](https://mailmanapi.com) prints it, puts it in an envelope with postage and mails it by USPS.
 
 No account, API key or subscription. One page is $1.67 by First-Class Mail, $9.80 by Certified Mail, and $13.16 by
 Certified Mail with an electronic return receipt.
 
 ## Add it
 
-**Claude Code**
-
-```sh
-claude mcp add mailmanapi -- npx -y postal-mail-mcp
-```
-
-Or install the plugin, which adds skills for letters, Certified Mail and PDFs:
+**Claude Code plugin**, with skills for letters, Certified Mail and PDFs. It uses our hosted server, so nothing runs on
+your computer:
 
 ```text
 /plugin marketplace add mailmanapi/postal-mail-mcp
 /plugin install mailmanapi@mailmanapi
+```
+
+**Claude Code, only the MCP server**
+
+```sh
+claude mcp add --transport http mailmanapi https://mailmanapi.com/mcp
 ```
 
 **Codex**
