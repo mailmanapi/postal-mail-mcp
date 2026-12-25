@@ -18,7 +18,7 @@ test("passes messages to the server and answers on stdout only", async () => {
     });
   });
   await new Promise(r => server.listen(0, "127.0.0.1", r));
-  const child = spawn(process.execPath, [bin, "--url", `http://127.0.0.1:${server.address().port}/mcp`], { env: { ...process.env, MAILMANAPI_KEY: "mm_test_abc" } });
+  const child = spawn(process.execPath, [bin, "--url", `http://127.0.0.1:${server.address().port}/mcp`], { env: { ...process.env, MAILMANAPI_KEY: "example" } });
   let out = "";
   child.stdout.on("data", d => { out += d; });
   const done = new Promise(r => child.on("close", r));
@@ -28,7 +28,7 @@ test("passes messages to the server and answers on stdout only", async () => {
   const lines = out.trim().split("\n").map(l => JSON.parse(l));
   assert.deepEqual(lines.map(l => l.id).sort(), [1, 2]);
   assert.equal(lines.find(l => l.id === 2).result.tools[0].name, "send_mail");
-  assert.ok(seen.every(([, auth]) => auth === "Bearer mm_test_abc"));
+  assert.ok(seen.every(([, auth]) => auth === "Bearer example"));
 });
 
 test("says its version and how to use it", () => {

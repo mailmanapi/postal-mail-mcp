@@ -1,6 +1,6 @@
 # postal-mail-mcp
 
-A Claude Code plugin, an MCP server and an agent skill that let your AI agent send postal mail: physical letters, USPS
+A Claude Code and Codex plugin, an MCP server and an agent skill that let your AI agent send postal mail: physical letters, USPS
 Certified Mail and postcards. The agent writes it, you check every page and the price, and you pay by card.
 [MailmanAPI](https://mailmanapi.com) prints it, puts it in an envelope with postage and mails it by USPS.
 
@@ -23,10 +23,17 @@ your computer:
 claude mcp add --transport http mailmanapi https://mailmanapi.com/mcp
 ```
 
-**Codex**
+**Codex plugin**, the skill and our hosted server:
 
 ```sh
-codex mcp add mailmanapi -- npx -y postal-mail-mcp
+codex plugin marketplace add mailmanapi/postal-mail-mcp
+codex plugin add mailmanapi@mailmanapi
+```
+
+**Codex, only the MCP server**
+
+```sh
+codex mcp add mailmanapi --url https://mailmanapi.com/mcp
 ```
 
 **Gemini CLI**
