@@ -81,6 +81,10 @@ before that.
 
 ## Skill for other agents
 
+```sh
+npx skills add mailmanapi/postal-mail-mcp
+```
+
 [`skills/send-postal-mail/SKILL.md`](skills/send-postal-mail/SKILL.md) tells any agent that reads skills how to mail a
 letter from start to finish: what to ask, which service fits, and when a Post Office counter is the better choice.
 
