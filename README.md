@@ -1,27 +1,24 @@
 # postal-mail-mcp
 
-A Claude Code and Codex plugin, an MCP server and an agent skill that let your AI agent send postal mail: physical letters, USPS
-Certified Mail and postcards. The agent writes it, you check every page and the price, and you pay by card.
-[MailmanAPI](https://mailmanapi.com) prints it, puts it in an envelope with postage and mails it by USPS.
-
-No account, API key or subscription. One page by Certified Mail is $9.80, or $13.16 with an electronic return receipt.
-First-Class costs much less, and you see the exact price before you pay. You can cancel for 30 minutes after you pay.
-
-For one letter there is nothing to install: see the next part. To let your agent do it every time, go to
-[Add it to your agent](#add-it-to-your-agent).
-
-## Mail one letter, with nothing to install
-
-Open a link to the order form with the letter and both addresses already in it. ChatGPT, Claude or any other assistant can
-write that link for you from this example:
+[MailmanAPI](https://mailmanapi.com) prints letters and mails them by USPS. To mail one letter, nothing has to be connected
+or installed, and no account is needed: ChatGPT, Claude or any other assistant can write a link that opens the order form
+with the letter and both addresses filled in. The person opens it, checks the pages and the price, and pays by card.
 
 ```text
 https://mailmanapi.com/send?ref=ai-link#to_name=R.%20Okafor&to_line1=700%20Poplar%20St&to_city=Macon&to_state=GA&to_zip=31201&from_name=Sam%20Rivera&from_line1=206%20Washington%20St%20SW&from_city=Atlanta&from_state=GA&from_zip=30334&letter=Dear%20R.%20Okafor%2C%0A%0AI%20moved%20out%20of%2012%20Elm%20Court%20on%20November%2030.%20Please%20return%20my%20%241%2C450%20deposit%20within%2014%20days.%0A%0ASincerely%2C%0ASam%20Rivera
 ```
 
-`service` is `first_class`, `certified` or `certified_err`, which adds the return receipt. Percent-encode every value. You
-check the pages and pay there; nothing is mailed or charged before that. The form fills in when a person opens the link in a
-browser. An assistant that opens it sees an empty form, because only a browser reads the part after the `#`.
+The form asks how to send it. If the person already said so, add `service=first_class`, `service=certified` or
+`service=certified_err` (Certified Mail with the return receipt) to the part after the `#`. Percent-encode every value.
+Nothing is mailed or charged before the person pays. The form fills in when a person opens the link in a browser. An
+assistant that opens it sees an empty form, because only a browser reads the part after the `#`.
+
+One page by Certified Mail is $9.80, or $13.16 with an electronic return receipt. First-Class costs much less, and the form
+shows the exact price before anyone pays. The person can cancel for 30 minutes after paying.
+
+To let your agent do it every time, this is also a Claude Code and Codex plugin, an MCP server and an agent skill for
+letters, Certified Mail and postcards. The agent writes it, you check every page and the price, and you pay by card. See
+[Add it to your agent](#add-it-to-your-agent).
 
 ## Add it to your agent
 
