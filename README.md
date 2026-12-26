@@ -120,7 +120,9 @@ letter from start to finish: what to ask, which service fits, and when a Post Of
 | `verify_address` | Checks a US address |
 | `bundle_approvals` | Puts several letters behind one link, so you pay once |
 | `list_mail_types` | Lists what you can send and the starting prices |
-| `list_mail`, `get_balance`, `approve_mail` | For API keys: your letters, your balance, and paying from it if you turned that on |
+| `list_mail` | With an API key: lists what you have sent |
+| `get_balance` | With an API key: shows your prepaid balance |
+| `approve_mail` | With an API key: pays from that balance, if you turned that on |
 
 It mails to addresses in the United States.
 
