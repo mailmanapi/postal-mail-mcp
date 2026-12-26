@@ -49,6 +49,6 @@
     "test": "node --test test/*.test.mjs"
   },
   "dependencies": {
-    "mailmanapi": "^0.1.8"
+    "mailmanapi": "^1.9.0"
   }
 }
