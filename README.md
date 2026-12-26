@@ -16,7 +16,7 @@ Open a link to the order form with the letter and both addresses already in it. 
 write that link for you from this example:
 
 ```text
-https://mailmanapi.com/send?ref=ai-link#service=first_class&to_name=R.%20Okafor&to_line1=700%20Poplar%20St&to_city=Macon&to_state=GA&to_zip=31201&from_name=Sam%20Rivera&from_line1=206%20Washington%20St%20SW&from_city=Atlanta&from_state=GA&from_zip=30334&letter=Dear%20R.%20Okafor%2C%0A%0AI%20moved%20out%20of%2012%20Elm%20Court%20on%20November%2030.%20Please%20return%20my%20%241%2C450%20deposit%20within%2014%20days.%0A%0ASincerely%2C%0ASam%20Rivera
+https://mailmanapi.com/send?ref=ai-link#to_name=R.%20Okafor&to_line1=700%20Poplar%20St&to_city=Macon&to_state=GA&to_zip=31201&from_name=Sam%20Rivera&from_line1=206%20Washington%20St%20SW&from_city=Atlanta&from_state=GA&from_zip=30334&letter=Dear%20R.%20Okafor%2C%0A%0AI%20moved%20out%20of%2012%20Elm%20Court%20on%20November%2030.%20Please%20return%20my%20%241%2C450%20deposit%20within%2014%20days.%0A%0ASincerely%2C%0ASam%20Rivera
 ```
 
 `service` is `first_class`, `certified` or `certified_err`, which adds the return receipt. Percent-encode every value. You
@@ -50,6 +50,14 @@ codex plugin add mailmanapi@mailmanapi
 
 ```sh
 codex mcp add mailmanapi --url https://mailmanapi.com/mcp
+```
+
+`codex exec` can't ask you, so it refuses to make a draft. To allow drafts there, add this to `~/.codex/config.toml`. A draft is
+free, and nothing is mailed until somebody approves it:
+
+```toml
+[mcp_servers.mailmanapi.tools.send_mail]
+approval_mode = "approve"
 ```
 
 **Gemini CLI**
