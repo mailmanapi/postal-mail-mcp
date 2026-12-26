@@ -1,6 +1,6 @@
 {
   "name": "mailmanapi",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Send physical mail from Codex: USPS letters, Certified Mail with a return receipt, and postcards. You check every page and pay by card.",
   "author": {
     "name": "MailmanAPI",
