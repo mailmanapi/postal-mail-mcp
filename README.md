@@ -4,7 +4,7 @@ A Claude Code and Codex plugin, an MCP server and an agent skill that let your A
 Certified Mail and postcards. The agent writes it, you check every page and the price, and you pay by card.
 [MailmanAPI](https://mailmanapi.com) prints it, puts it in an envelope with postage and mails it by USPS.
 
-No account, API key or subscription. One page is $1.67 by First-Class Mail, $9.80 by Certified Mail, and $13.16 by
+No account, API key or subscription. One page is $1.49 by First-Class Mail, $9.80 by Certified Mail, and $13.16 by
 Certified Mail with an electronic return receipt. You can cancel for 30 minutes after you pay.
 
 For one letter there is nothing to install: see the next part. To let your agent do it every time, go to
