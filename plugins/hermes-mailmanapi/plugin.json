@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mailmanapi",
+  "version": "1.0.0",
+  "description": "Mail real USPS letters, Certified Mail and postcards from Hermes. No account or API key: Hermes makes a free draft, and you check every page and pay by card on a private link before anything is mailed. U.S. addresses only.",
+  "author": {
+    "name": "MailmanAPI",
+    "email": "support@mailmanapi.com",
+    "url": "https://mailmanapi.com"
+  },
+  "homepage": "https://mailmanapi.com/assistants?ref=hermes",
+  "repository": "https://github.com/mailmanapi/postal-mail-mcp",
+  "license": "MIT",
+  "keywords": ["physical mail", "mail a letter", "certified mail", "return receipt", "postcard", "usps", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "mailmanapi": { "trust": "untrusted" }
+      }
+    }
+  }
+}
