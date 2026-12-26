@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mailmanapi",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Send physical mail from your AI agent: USPS letters, Certified Mail with a return receipt, and postcards. You check every page and pay by card.",
   "author": {
     "name": "MailmanAPI",

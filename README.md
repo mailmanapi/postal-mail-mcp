@@ -5,9 +5,25 @@ Certified Mail and postcards. The agent writes it, you check every page and the 
 [MailmanAPI](https://mailmanapi.com) prints it, puts it in an envelope with postage and mails it by USPS.
 
 No account, API key or subscription. One page is $1.67 by First-Class Mail, $9.80 by Certified Mail, and $13.16 by
-Certified Mail with an electronic return receipt.
+Certified Mail with an electronic return receipt. You can cancel for 30 minutes after you pay.
 
-## Add it
+For one letter there is nothing to install: see the next part. To let your agent do it every time, go to
+[Add it to your agent](#add-it-to-your-agent).
+
+## Mail one letter, with nothing to install
+
+Open a link to the order form with the letter and both addresses already in it. ChatGPT, Claude or any other assistant can
+write that link for you from this example:
+
+```text
+https://mailmanapi.com/send?ref=ai-link#service=first_class&to_name=R.%20Okafor&to_line1=700%20Poplar%20St&to_city=Macon&to_state=GA&to_zip=31201&from_name=Sam%20Rivera&from_line1=206%20Washington%20St%20SW&from_city=Atlanta&from_state=GA&from_zip=30334&letter=Dear%20R.%20Okafor%2C%0A%0AI%20moved%20out%20of%2012%20Elm%20Court%20on%20November%2030.%20Please%20return%20my%20%241%2C450%20deposit%20within%2014%20days.%0A%0ASincerely%2C%0ASam%20Rivera
+```
+
+`service` is `first_class`, `certified` or `certified_err`, which adds the return receipt. Percent-encode every value. You
+check the pages and pay there; nothing is mailed or charged before that. The form fills in when a person opens the link in a
+browser. An assistant that opens it sees an empty form, because only a browser reads the part after the `#`.
+
+## Add it to your agent
 
 **Claude Code plugin**, with skills for letters, Certified Mail and PDFs. It uses our hosted server, so nothing runs on
 your computer:

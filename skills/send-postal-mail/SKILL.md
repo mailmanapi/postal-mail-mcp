@@ -12,7 +12,18 @@ The person checks the pages and pays by card on a private link, so an agent can 
 ## Connect
 
 Use the MCP server at `https://mailmanapi.com/mcp` (streamable HTTP, no sign-in). Without MCP, send the same fields to `POST https://mailmanapi.com/v1/mail`
-([reference](https://mailmanapi.com/developers)), or open https://mailmanapi.com/send in a browser and fill in the form.
+([reference](https://mailmanapi.com/developers)).
+
+No MCP and no way to call an API? Write the letter in the chat and give the person a link that opens the order form with
+everything filled in. They need no account and install nothing. This one works; put their letter and addresses in,
+percent-encoded:
+
+```text
+https://mailmanapi.com/send?ref=ai-link#service=first_class&to_name=R.%20Okafor&to_line1=700%20Poplar%20St&to_city=Macon&to_state=GA&to_zip=31201&from_name=Sam%20Rivera&from_line1=206%20Washington%20St%20SW&from_city=Atlanta&from_state=GA&from_zip=30334&letter=Dear%20R.%20Okafor%2C%0A%0AI%20moved%20out%20of%2012%20Elm%20Court%20on%20November%2030.%20Please%20return%20my%20%241%2C450%20deposit%20within%2014%20days.%0A%0ASincerely%2C%0ASam%20Rivera
+```
+
+`service` is `first_class`, `certified` or `certified_err`, which adds the return receipt. If you open the link yourself the form
+looks empty, because only a browser reads the part after the `#`.
 
 ## Steps
 
