@@ -40,6 +40,7 @@ The tools come from MailmanAPI's MCP server at `https://mailmanapi.com/mcp`. The
 | `quote_mail` | The exact price of one piece of mail |
 | `send_mail` | Makes a free draft and returns the approval link. It doesn't mail or charge anything. |
 | `get_mail` | Where a letter is, with its tracking number |
+| `draft_letters` | One letter for each row of a list, one link for all of them |
 | `bundle_approvals` | One link to pay for several drafts |
 
 The server also lists `list_mail`, `cancel_mail`, `verify_address`, `get_balance` and `approve_mail`. `approve_mail` pays from a prepaid balance and needs an API key. This package sends none, so it can't spend anything.

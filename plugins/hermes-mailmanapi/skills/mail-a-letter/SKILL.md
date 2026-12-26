@@ -21,7 +21,7 @@ MailmanAPI prints the letter, puts it in an envelope with postage and mails it b
 5. **Give them the approval link and the total.** They read every page there and pay by card. They can cancel for 30 minutes after paying.
 6. **Keep the `mail_url`.** `get_mail` with it says where the letter is and gives its tracking number. Say a letter is on its way only when `get_mail` says so.
 
-For several people, make one draft each, then `bundle_approvals` returns one link to pay for all of them.
+For several people or a list, call `draft_letters` once: write the letter with a {blank} wherever people differ, give each row its address and values, and hand over the one link it returns.
 
 ## Keep it safe
 

@@ -46,7 +46,7 @@ the return receipt. If you open the link yourself the form looks empty, because 
    after paying.
 6. **Keep the `mail_url`.** `get_mail` with it says where the letter is and gives its tracking number.
 
-Several recipients: make one draft each, then `bundle_approvals` returns one link to pay for all of them.
+For several people or a list, call `draft_letters` once: write the letter with a {blank} wherever people differ, give each row its address and values, and hand over the one link it returns.
 
 ## Keep it safe
 
