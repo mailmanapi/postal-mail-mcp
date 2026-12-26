@@ -35,7 +35,7 @@ looks empty, because only a browser reads the part after the `#`.
 
    | They want | `product`, `service` | One page |
    | --- | --- | --- |
-   | An ordinary letter | `letter`, `first_class` | the lowest; `quote_mail` says it |
+   | An ordinary letter | `letter`, `first_class` | `quote_mail` says it |
    | Tracking, and a signature at delivery | `letter`, `certified` | $9.80 |
    | That, and the signature sent back as a PDF | `letter`, `certified_err` | $13.16 |
    | A 4x6 postcard | `postcard`, `first_class` | $1.41 |
