@@ -118,6 +118,8 @@ letter from start to finish: what to ask, which service fits, and when a Post Of
 | --- | --- |
 | `send_mail` | Prepares a letter or postcard, free, and returns the link where you check it and pay |
 | `draft_letters` | Makes one letter for each row of a list from one text with {blanks}, and one link for all of them |
+| `change_letters` | Changes letters you haven't paid for yet: somebody left out, an amount or a date corrected |
+| `draft_contractor_notice` | Fills in a Florida Notice to Owner or a California 20-day preliminary notice from the facts of the job |
 | `quote_mail` | Gives the exact price |
 | `get_mail` | Says where a letter is, with its tracking number |
 | `cancel_mail` | Deletes a draft, or stops a paid letter within 30 minutes |
