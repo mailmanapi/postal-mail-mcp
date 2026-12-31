@@ -117,7 +117,7 @@ letter from start to finish: what to ask, which service fits, and when a Post Of
 | Tool | What it does |
 | --- | --- |
 | `send_mail` | Prepares a letter or postcard, free, and returns the link where you check it and pay |
-| `draft_letters` | Makes one letter for each row of a list from one text with {blanks}, and one link for all of them |
+| `draft_letters` | Makes one letter for each row of a list, from one text with {blanks} or one finished PDF, and one link for all of them |
 | `change_letters` | Changes letters you haven't paid for yet: somebody left out, an amount or a date corrected |
 | `draft_contractor_notice` | Fills in a Florida Notice to Owner or a California 20-day preliminary notice from the facts of the job |
 | `quote_mail` | Gives the exact price |
@@ -129,6 +129,7 @@ letter from start to finish: what to ask, which service fits, and when a Post Of
 | `list_mail` | With an API key: lists what you have sent |
 | `get_balance` | With an API key: shows your prepaid balance |
 | `approve_mail` | With an API key: pays from that balance, if you turned that on |
+| `approve_order` | With an API key: pays for a whole order from that balance at once, with one receipt |
 
 It mails to addresses in the United States.
 
