@@ -1,8 +1,16 @@
 # postal-mail-mcp
 
-[MailmanAPI](https://mailmanapi.com) prints letters and mails them by USPS. To mail one letter, nothing has to be connected
-or installed, and no account is needed: ChatGPT, Claude or any other assistant can write a link that opens the order form
-with the letter and both addresses filled in. The person opens it, checks the pages and the price, and pays by card.
+Let an AI agent mail a physical letter: no signup, no account, no API key. The agent writes a prefilled URL with the letter and
+both addresses in it, or calls this MCP server and gets a payment link back. A person checks the pages and pays by card at
+checkout, and [MailmanAPI](https://mailmanapi.com) prints the letter and mails it by USPS.
+
+One page is $1.49 by First-Class, $9.80 by USPS Certified Mail or $13.16 with the signed return receipt, postage included. From
+25 letters in one order, First-Class is $1.25 each. The person can cancel for 30 minutes after paying.
+
+## Mail one letter with only a link
+
+An agent that can only open web pages needs no POST request and nothing installed. ChatGPT, Claude or any other assistant can
+write this link; put your letter and addresses in it and give it to the person who pays:
 
 ```text
 https://mailmanapi.com/send?ref=ai-link#to_name=R.%20Okafor&to_line1=700%20Poplar%20St&to_city=Macon&to_state=GA&to_zip=31201&from_name=Sam%20Rivera&from_line1=206%20Washington%20St%20SW&from_city=Atlanta&from_state=GA&from_zip=30334&letter=Dear%20R.%20Okafor%2C%0A%0AI%20moved%20out%20of%2012%20Elm%20Court%20on%20November%2030.%20Please%20return%20my%20%241%2C450%20deposit%20within%2014%20days.%0A%0ASincerely%2C%0ASam%20Rivera
@@ -10,11 +18,8 @@ https://mailmanapi.com/send?ref=ai-link#to_name=R.%20Okafor&to_line1=700%20Popla
 
 The form asks how to send it. If the person already said so, add `service=first_class`, `service=certified` or
 `service=certified_err` (Certified Mail with the return receipt) to the part after the `#`. Percent-encode every value.
-Nothing is mailed or charged before the person pays. The form fills in when a person opens the link in a browser. An
-assistant that opens it sees an empty form, because only a browser reads the part after the `#`.
-
-One page by Certified Mail is $9.80, or $13.16 with an electronic return receipt. One page by First-Class is $1.49, or $1.25
-each from 25 letters in one order, postage included. The form shows the exact price before anyone pays. The person can cancel for 30 minutes after paying.
+The form shows the exact price, and nothing is mailed or charged before the person pays. It fills in when a person opens the
+link in a browser. An assistant that opens it sees an empty form, because only a browser reads the part after the `#`.
 
 Have a list? With the server below connected, give your agent a spreadsheet and one letter. It makes a letter for each
 person, with their own name, amount or date in it, or sends everyone the same finished PDF. One link covers all of them, up to
@@ -107,6 +112,8 @@ before that.
 
 ## Skill for other agents
 
+Plain text, for an agent that reads web pages: https://raw.githubusercontent.com/mailmanapi/postal-mail-mcp/main/skills/send-postal-mail/SKILL.md
+
 ```sh
 npx skills add mailmanapi/postal-mail-mcp
 ```
@@ -137,7 +144,8 @@ It mails to addresses in the United States.
 
 ## With an API key
 
-Set `MAILMANAPI_KEY` in the server's environment. Get one at [mailmanapi.com/developers](https://mailmanapi.com/developers).
+You don't need one to mail a letter that a person pays for. A key is for test letters and for paying from a prepaid balance. Set
+`MAILMANAPI_KEY` in the server's environment. Get one at [mailmanapi.com/developers](https://mailmanapi.com/developers).
 A test key goes through every step, and nothing is mailed or charged.
 
 Building in Node or Python instead? See [mailmanapi-js](https://github.com/mailmanapi/mailmanapi-js) and

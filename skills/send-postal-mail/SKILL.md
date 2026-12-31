@@ -1,22 +1,24 @@
 ---
 name: send-postal-mail
-description: Send physical mail for someone, such as a paper letter, USPS Certified Mail with a return receipt, or a postcard, to a U.S. address. Use when a person asks an agent to mail, post or send a real letter, needs proof that a letter was delivered, or has no printer or stamps. Not for email, fax, packages or addresses outside the U.S.
+description: Send physical mail for someone, such as a paper letter, USPS Certified Mail with a return receipt, or a postcard, to a U.S. address. No signup, account or API key. You write a prefilled link or get a payment link back, and the person pays by card. Use when a person asks an agent to mail, post or send a real letter, needs proof that a letter was delivered, or has no printer or stamps. Not for email, fax, packages or addresses outside the U.S.
 license: MIT
 ---
 
 # Send postal mail
 
-MailmanAPI prints the letter, puts it in an envelope with postage and mails it by USPS. No account or API key is needed.
-The person checks the pages and pays by card on a private link, so an agent can prepare mail but can't spend
-their money, unless they gave it a wallet for that.
+Mail a physical letter for someone: no signup, no account, no API key. Write a prefilled URL with the letter and both
+addresses in it, or call the API or MCP server and get a payment link back. The person checks the pages and pays by card at
+checkout, and MailmanAPI prints the letter and mails it by USPS. One page is $1.49 by First-Class, $9.80 by Certified Mail or
+$13.16 with the signed return receipt, postage included. You can prepare mail but can't spend their money, unless they gave
+you a wallet for that.
 
 ## Connect
 
 Use the MCP server at `https://mailmanapi.com/mcp` (streamable HTTP, no sign-in). Without MCP, send the same fields to `POST https://mailmanapi.com/v1/mail`
 ([reference](https://mailmanapi.com/developers)).
 
-No MCP and no way to call an API? Write the letter in the chat and give the person a link that opens the order form with
-everything filled in. They need no account and install nothing. This one works; put their letter and addresses in,
+Can you only open web pages? You need no POST request. Write the letter in the chat and give the person a link that opens the
+order form with everything filled in. They need no account and install nothing. This one works; put their letter and addresses in,
 percent-encoded:
 
 ```text
@@ -36,7 +38,7 @@ the return receipt. If you open the link yourself the form looks empty, because 
 
    | They want | `product`, `service` | One page |
    | --- | --- | --- |
-   | An ordinary letter | `letter`, `first_class` | `quote_mail` says it |
+   | An ordinary letter | `letter`, `first_class` | $1.49 |
    | Tracking, and a signature at delivery | `letter`, `certified` | $9.80 |
    | That, and the signature sent back as a PDF | `letter`, `certified_err` | $13.16 |
    | A 4x6 postcard | `postcard`, `first_class` | $1.41 |
