@@ -21,8 +21,9 @@ person, with their own name, amount or date in it, or sends everyone the same fi
 500. You read them there and pay once. Without an agent, the same works at [mailmanapi.com/letters/list](https://mailmanapi.com/letters/list).
 
 To let your agent do it every time, this is also a Claude Code and Codex plugin, an MCP server and an agent skill for
-letters, Certified Mail and postcards. The agent writes it, you check every page and the price, and you pay by card. See
-[Add it to your agent](#add-it-to-your-agent).
+letters, Certified Mail and postcards. The agent writes it, you check every page and the price, and you pay by card. An
+agent you gave a wallet, such as Stripe's Link, can mail a letter and pay for it itself in one call:
+[how an AI pays](https://mailmanapi.com/llms.txt). See [Add it to your agent](#add-it-to-your-agent).
 
 ## Add it to your agent
 
