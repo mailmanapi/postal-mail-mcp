@@ -13,8 +13,8 @@ The form asks how to send it. If the person already said so, add `service=first_
 Nothing is mailed or charged before the person pays. The form fills in when a person opens the link in a browser. An
 assistant that opens it sees an empty form, because only a browser reads the part after the `#`.
 
-One page by Certified Mail is $9.80, or $13.16 with an electronic return receipt. First-Class costs much less, and the form
-shows the exact price before anyone pays. The person can cancel for 30 minutes after paying.
+One page by Certified Mail is $9.80, or $13.16 with an electronic return receipt. One page by First-Class is $1.49, or $1.25
+each from 25 letters in one order, postage included. The form shows the exact price before anyone pays. The person can cancel for 30 minutes after paying.
 
 Have a list? With the server below connected, give your agent a spreadsheet and one letter. It makes a letter for each
 person, with their own name, amount or date in it, or sends everyone the same finished PDF. One link covers all of them, up to
