@@ -17,7 +17,8 @@ One page by Certified Mail is $9.80, or $13.16 with an electronic return receipt
 shows the exact price before anyone pays. The person can cancel for 30 minutes after paying.
 
 Have a list? With the server below connected, give your agent a spreadsheet and one letter. It makes a letter for each
-person, with their own name, amount or date in it, and one link for all of them, up to 100. You read them there and pay once.
+person, with their own name, amount or date in it, or sends everyone the same finished PDF. One link covers all of them, up to
+500. You read them there and pay once. Without an agent, the same works at [mailmanapi.com/letters/list](https://mailmanapi.com/letters/list).
 
 To let your agent do it every time, this is also a Claude Code and Codex plugin, an MCP server and an agent skill for
 letters, Certified Mail and postcards. The agent writes it, you check every page and the price, and you pay by card. See
