@@ -9,7 +9,8 @@
       "name": "mailmanapi",
       "source": {
         "source": "github",
-        "repo": "mailmanapi/claude-plugin"
+        "repo": "mailmanapi/claude-plugin",
+        "ref": "claude-code"
       },
       "description": "Send physical mail from Claude Code: USPS letters and Certified Mail with a return receipt. You see the pages and the price before you pay.",
       "homepage": "https://mailmanapi.com/assistants"
