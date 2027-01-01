@@ -1,6 +1,6 @@
 {
   "name": "postal-mail",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "description": "Mail a physical letter from your AI agent: USPS letters, Certified Mail with the return receipt as a PDF or green card, and postcards. No signup, account or API key: you check every page and pay by card.",
   "mcpServers": {
     "mailmanapi": {
