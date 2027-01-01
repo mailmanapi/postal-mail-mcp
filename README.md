@@ -3,12 +3,15 @@
 Let an AI agent mail a physical letter: no signup, no account, no API key. How an agent does it, with a whole example:
 https://mailmanapi.com/guides/ai-agent-send-letter-no-account
 
+In [Claude](https://mailmanapi.com/go/claude-guide) and [ChatGPT](https://mailmanapi.com/go/chatgpt-guide), add it from the directory, with
+nothing to paste. Testing is free: one call makes a test key, and nothing is printed or charged.
+
 The agent writes a prefilled URL with the letter and both addresses in it, or calls this MCP server and gets a payment link
 back. A person checks the pages and pays by card at checkout, and [MailmanAPI](https://mailmanapi.com) prints the letter and
 mails it by USPS.
 
-One page is $1.49 by First-Class, $9.80 by USPS Certified Mail or $13.16 with the signed return receipt, postage included. From
-25 letters in one order, First-Class is $1.25 each. The person can cancel for 30 minutes after paying.
+One page is $1.49 by First-Class, $9.80 by USPS Certified Mail or $13.16 with the signed return receipt, postage included.
+The person can cancel for 30 minutes after paying.
 
 ## Mail one letter with only a link
 
@@ -26,7 +29,7 @@ link in a browser. An assistant that opens it sees an empty form, because only a
 
 Have a list? With the server below connected, give your agent a spreadsheet and one letter. It makes a letter for each
 person, with their own name, amount or date in it, or sends everyone the same finished PDF. One link covers all of them, up to
-500. You read them there and pay once. Without an agent, the same works at [mailmanapi.com/letters/list](https://mailmanapi.com/letters/list).
+500. You read them there and pay once. From 25 letters in one order, First-Class is $1.25 each. Without an agent, the same works at [mailmanapi.com/letters/list](https://mailmanapi.com/letters/list).
 
 To let your agent do it every time, this is also a Claude Code and Codex plugin, an MCP server and an agent skill for
 letters, Certified Mail and postcards. The agent writes it, you check every page and the price, and you pay by card. An
