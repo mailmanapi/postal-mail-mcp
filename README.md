@@ -1,8 +1,11 @@
 # postal-mail-mcp
 
-Let an AI agent mail a physical letter: no signup, no account, no API key. The agent writes a prefilled URL with the letter and
-both addresses in it, or calls this MCP server and gets a payment link back. A person checks the pages and pays by card at
-checkout, and [MailmanAPI](https://mailmanapi.com) prints the letter and mails it by USPS.
+Let an AI agent mail a physical letter: no signup, no account, no API key. How an agent does it, with a whole example:
+https://mailmanapi.com/guides/ai-agent-send-letter-no-account
+
+The agent writes a prefilled URL with the letter and both addresses in it, or calls this MCP server and gets a payment link
+back. A person checks the pages and pays by card at checkout, and [MailmanAPI](https://mailmanapi.com) prints the letter and
+mails it by USPS.
 
 One page is $1.49 by First-Class, $9.80 by USPS Certified Mail or $13.16 with the signed return receipt, postage included. From
 25 letters in one order, First-Class is $1.25 each. The person can cancel for 30 minutes after paying.

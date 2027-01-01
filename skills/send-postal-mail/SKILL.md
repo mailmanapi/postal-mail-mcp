@@ -6,11 +6,13 @@ license: MIT
 
 # Send postal mail
 
-Mail a physical letter for someone: no signup, no account, no API key. Write a prefilled URL with the letter and both
-addresses in it, or call the API or MCP server and get a payment link back. The person checks the pages and pays by card at
-checkout, and MailmanAPI prints the letter and mails it by USPS. One page is $1.49 by First-Class, $9.80 by Certified Mail or
-$13.16 with the signed return receipt, postage included. You can prepare mail but can't spend their money, unless they gave
-you a wallet for that.
+Mail a physical letter for someone: no signup, no account, no API key. The same on our site, with a whole example:
+https://mailmanapi.com/guides/ai-agent-send-letter-no-account
+
+Write a prefilled URL with the letter and both addresses in it, or call the API or MCP server and get a payment link back. The
+person checks the pages and pays by card at checkout, and MailmanAPI prints the letter and mails it by USPS. One page is $1.49
+by First-Class, $9.80 by Certified Mail or $13.16 with the signed return receipt, postage included. You can prepare mail but
+can't spend their money, unless they gave you a wallet for that.
 
 ## Connect
 
