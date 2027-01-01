@@ -1,6 +1,6 @@
 ---
 name: send-postal-mail
-description: Send physical mail for someone, such as a paper letter, USPS Certified Mail with a return receipt, or a postcard, to a U.S. address. No signup, account or API key. You write a prefilled link or get a payment link back, and the person pays by card. Use when a person asks an agent to mail, post or send a real letter, needs proof that a letter was delivered, or has no printer or stamps. Not for email, fax, packages or addresses outside the U.S.
+description: Send physical mail for someone, such as a paper letter, USPS Certified Mail with the return receipt as a PDF or green card, or a postcard, to a U.S. address. No signup, account or API key. You write a prefilled link or get a payment link back, and the person pays by card. Use when a person asks an agent to mail, post or send a real letter, needs proof that a letter was delivered, or has no printer or stamps. Not for email, fax, packages or addresses outside the U.S.
 license: MIT
 ---
 
@@ -11,8 +11,8 @@ https://mailmanapi.com/guides/ai-agent-send-letter-no-account
 
 Write a prefilled URL with the letter and both addresses in it, or call the API or MCP server and get a payment link back. The
 person checks the pages and pays by card at checkout, and MailmanAPI prints the letter and mails it by USPS. One page is $1.49
-by First-Class, $9.80 by Certified Mail or $13.16 with the signed return receipt, postage included. You can prepare mail but
-can't spend their money, unless they gave you a wallet for that.
+by First-Class, $9.80 by Certified Mail, $13.16 with the signed return receipt as a PDF or $16.04 with the paper green card,
+postage included. You can prepare mail but can't spend their money, unless they gave you a wallet for that.
 
 ## Connect
 
@@ -43,6 +43,8 @@ the return receipt. If you open the link yourself the form looks empty, because 
    | An ordinary letter | `letter`, `first_class` | $1.49 |
    | Tracking, and a signature at delivery | `letter`, `certified` | $9.80 |
    | That, and the signature sent back as a PDF | `letter`, `certified_err` | $13.16 |
+   | The signature on the paper green card, by mail | `letter`, `certified_green_card` | $16.04 |
+   | Only the person named may sign, with the green card | `letter`, `certified_restricted` | $32.59 |
    | A 4x6 postcard | `postcard`, `first_class` | $1.41 |
 
    `quote_mail` gives the exact price for more pages, Priority Mail and larger postcards.

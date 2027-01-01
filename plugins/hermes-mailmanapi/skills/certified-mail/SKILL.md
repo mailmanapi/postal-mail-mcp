@@ -1,6 +1,6 @@
 ---
 name: certified-mail
-description: Send USPS Certified Mail with tracking and an electronic return receipt, without going to the post office. Use when someone needs proof that a letter was mailed, delivered and signed for, such as a security deposit demand, a credit report dispute, a debt validation letter, a gym or subscription cancellation, an insurance dispute or a formal notice.
+description: Send USPS Certified Mail with tracking and the return receipt as a PDF or on the paper green card, without going to the post office. Use when someone needs proof that a letter was mailed, delivered and signed for, such as a security deposit demand, a credit report dispute, a debt validation letter, a gym or subscription cancellation, an insurance dispute or a formal notice.
 license: MIT
 ---
 
@@ -14,9 +14,9 @@ The choice is the person's. If they haven't said, ask once, with the prices from
 
 - `certified_err`, with an electronic return receipt: they get USPS's PDF with the signature and the date. Pick it when they may have to show it to a court, a bureau or a bank.
 - `certified`, without it: tracking and a signature at delivery, but no copy of the signature.
+- `certified_green_card`: the signature comes back on the paper card, by mail. Pick it only when a court, a lease or a contract asks for the card.
+- `certified_restricted`: only the person named may sign, and the green card comes back. Not for a company.
 - `first_class` is enough when nobody will ever ask for proof. Say that too.
-
-The receipt is electronic. There is no green card.
 
 ## Before the draft
 

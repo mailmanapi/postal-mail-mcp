@@ -10,8 +10,9 @@ The agent writes a prefilled URL with the letter and both addresses in it, or ca
 back. A person checks the pages and pays by card at checkout, and [MailmanAPI](https://mailmanapi.com) prints the letter and
 mails it by USPS.
 
-One page is $1.49 by First-Class, $9.80 by USPS Certified Mail or $13.16 with the signed return receipt, postage included.
-The person can cancel for 30 minutes after paying.
+One page is $1.49 by First-Class, $9.80 by USPS Certified Mail, postage included. With the return receipt it's
+$13.16 as USPS's PDF of the signature, or $16.04 with the paper green card. Restricted Delivery, where only the person named
+may sign, is there too. The person can cancel for 30 minutes after paying.
 
 ## Mail one letter with only a link
 
@@ -23,7 +24,7 @@ https://mailmanapi.com/send?ref=ai-link#to_name=R.%20Okafor&to_line1=700%20Popla
 ```
 
 The form asks how to send it. If the person already said so, add `service=first_class`, `service=certified` or
-`service=certified_err` (Certified Mail with the return receipt) to the part after the `#`. Percent-encode every value.
+`service=certified_err` (Certified Mail with the return receipt as a PDF) to the part after the `#`. Percent-encode every value.
 The form shows the exact price, and nothing is mailed or charged before the person pays. It fills in when a person opens the
 link in a browser. An assistant that opens it sees an empty form, because only a browser reads the part after the `#`.
 

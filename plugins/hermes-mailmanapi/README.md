@@ -1,6 +1,6 @@
 # MailmanAPI for Hermes
 
-Mail real letters from Hermes: ordinary USPS letters, Certified Mail with a return receipt, and postcards. Hermes writes the letter with you and makes a free draft. You read every page and pay by card on a private link. Nothing is printed or mailed before that.
+Mail real letters from Hermes: ordinary USPS letters, Certified Mail with the return receipt as a PDF or green card, and postcards. Hermes writes the letter with you and makes a free draft. You read every page and pay by card on a private link. Nothing is printed or mailed before that.
 
 No account, no API key, no printer or stamps. U.S. addresses only.
 
@@ -21,7 +21,7 @@ Start a new session and ask, for example:
 
 ## What it costs
 
-You pay for each letter, with postage, printing and the envelope included. One page of Certified Mail is $9.80, or $13.16 with the return receipt. First-Class costs much less. Hermes can quote any letter before it makes a draft, and the approval page shows the same total. Drafts are free. All prices: [mailmanapi.com/rates](https://mailmanapi.com/rates?ref=hermes)
+You pay for each letter, with postage, printing and the envelope included. One page of Certified Mail is $9.80, $13.16 with the return receipt as a PDF or $16.04 with the paper green card. First-Class costs much less. Hermes can quote any letter before it makes a draft, and the approval page shows the same total. Drafts are free. All prices: [mailmanapi.com/rates](https://mailmanapi.com/rates?ref=hermes)
 
 After you pay, you have 30 minutes to cancel.
 
